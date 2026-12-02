@@ -67,7 +67,8 @@ fn odd_stride_covers_all_byte_values() {
 #[test]
 fn ramp_covers_all_values_in_order() {
     let buf = ramp_bytes(256);
-    let expected: Vec<u8> = (0..256u32).map(|i| i as u8).collect();
+    // the ramp IS (0..256) truncated to u8 — which is (0..256) itself
+    let expected: Vec<u8> = (0..=255u8).collect();
     assert_eq!(buf, expected, "ramp covers every value in order");
 }
 
