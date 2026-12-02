@@ -36,7 +36,10 @@ pub fn bytes(len: usize, stride: u32) -> Vec<u8> {
 #[must_use]
 pub fn seeded_bytes(seed: u64, len: usize) -> Vec<u8> {
     let mut s = seed | 1;
-    #[allow(clippy::cast_possible_truncation)] // fixture bytes truncate deliberately
+    #[allow(
+        clippy::cast_possible_truncation,  // fixture bytes truncate deliberately
+        clippy::cast_sign_loss             // the high word is non-negative
+    )]
     (0..len)
         .map(|_| {
             s ^= s << 13;
@@ -59,6 +62,8 @@ pub fn sorted_u64(n: usize) -> Vec<u64> {
 /// `(i % 256) as u8` — a strictly repeating ramp, useful when a hash
 /// or codec must see every byte value in order.
 #[must_use]
+// fixture bytes truncate deliberately: i % 256 IS the fixture
+#[allow(clippy::cast_possible_truncation)]
 pub fn ramp_bytes(len: usize) -> Vec<u8> {
     (0..len).map(|i| i as u8).collect()
 }
