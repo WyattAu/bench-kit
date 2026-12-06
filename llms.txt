@@ -1,0 +1,14 @@
+# bench-kit
+
+> Deterministic bench fixture builders: arithmetic-chain buffers, seeded byte streams, sorted sequences — reproducible iai inputs, no_std. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [bench-kit](https://docs.rs/bench-kit): v0.1.0, Deterministic bench fixture builders: arithmetic-chain buffers, seeded byte streams, sorted sequences — reproducible iai inputs, no_std
+
+## Docs
+
+- [bench-kit site](https://bench-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/bench-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
