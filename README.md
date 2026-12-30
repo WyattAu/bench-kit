@@ -23,7 +23,7 @@ reproducible run-to-run. L0 leaf, no_std.
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.1.0</td><td></td></tr>
-<tr><td>downloads</td><td>167</td><td><sub>=</sub></td></tr>
+<tr><td>downloads</td><td>169</td><td><sub>=</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
 <tr><td>ci.pass_rate.30d</td><td>71.4 %</td><td><sub>=</sub></td></tr>
 <tr><td>ci.runs_completed.30d</td><td>14</td><td><sub>=</sub></td></tr>
@@ -60,7 +60,7 @@ reproducible run-to-run. L0 leaf, no_std.
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| bench-kit | 0.1.0 | 167 | 0 | 0 | n/a | 0 | false | false |
+| bench-kit | 0.1.0 | 169 | 0 | 0 | n/a | 0 | false | false |
 </details>
 
 ```mermaid
@@ -85,6 +85,6 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| bench-kit | 0.1.0 | 167 | 0 | 0 | n/a | 0 | false | false |
+| bench-kit | 0.1.0 | 169 | 0 | 0 | n/a | 0 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
