@@ -4,6 +4,9 @@
 [cargo-vet]
 version = "0.10"
 
+[policy.bench-kit]
+audit-as-crates-io = true
+
 [[exemptions.bincode]]
 version = "1.3.3"
 criteria = "safe-to-run"
@@ -58,22 +61,6 @@ criteria = "safe-to-run"
 
 [[exemptions.semver]]
 version = "1.0.28"
-criteria = "safe-to-run"
-
-[[exemptions.serde]]
-version = "1.0.229"
-criteria = "safe-to-run"
-
-[[exemptions.serde_core]]
-version = "1.0.229"
-criteria = "safe-to-run"
-
-[[exemptions.serde_derive]]
-version = "1.0.229"
-criteria = "safe-to-run"
-
-[[exemptions.serde_json]]
-version = "1.0.154"
 criteria = "safe-to-run"
 
 [[exemptions.syn]]
